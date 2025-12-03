@@ -1,0 +1,1 @@
+import{_ as t}from"./create.vue_vue_type_script_setup_true_lang-CBnbnweP.js";import{_ as o}from"./set.vue_vue_type_script_setup_true_lang-NNAtOniJ.js";import"./hook-CMMM0Z9E.js";import"./index-qjOgrF7Q.js";import"./index-CTHHosA0.js";const r=[{key:"create",content:"用户创建房间要求",title:"创建房间",component:t},{key:"type",content:"房间设置",title:"房间设置",component:o}];export{r as list};

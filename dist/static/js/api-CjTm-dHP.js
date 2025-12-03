@@ -1,0 +1,1 @@
+import{aS as e,aT as o}from"./index-qjOgrF7Q.js";const r=t=>e.request("post",o("room-type/index"),{data:t}),a=t=>e.request("post",o("room-type/add"),{data:t}),p=t=>e.request("post",o("room-type/update"),{data:t}),u=t=>e.request("post",o("room-type/change-status"),{data:t}),n=t=>e.request("post",o("room-type/data"),{data:t});export{a,u as c,n as g,r,p as u};

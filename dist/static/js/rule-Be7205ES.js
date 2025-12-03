@@ -1,0 +1,1 @@
+import{x as e}from"./index-qjOgrF7Q.js";const t=e({nickname:[{required:!0,message:"昵称不可为空",trigger:"blur"}],country_code:[{required:!0,message:"国家不可为空",trigger:"blur"}],wealth_level:[{required:!0,message:"财富等级不可为空",trigger:"blur"}],charm_level:[{required:!0,message:"魅力等级不可为空",trigger:"blur"}],online_status:[{required:!0,message:"在线状态不可为空",trigger:"blur"}]});export{t as f};
